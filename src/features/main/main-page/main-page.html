@@ -1,0 +1,79 @@
+<div class="main-img" tuiPlatform="web">
+  <div tuiCardLarge tuiSurface="floating" class="card tui-space_top-4">
+    <header tuiHeader>
+      <!-- Профессиональное <br /> -->
+      <h2 tuiTitle>
+        сведение & мастеринг <br />
+        треков
+      </h2>
+      <span tuiSubtitle>Полноценное сведение вашего голоса и бита</span>
+    </header>
+
+    <section>
+      <ul tuiList>
+        <li>Динамическая и пространственная обработка</li>
+        <li>Эквализация, улучшение стерео</li>
+        <li>Тональная коррекция голоса (auto-tune)</li>
+        <li>Ритмическая коррекция</li>
+        <li>Работа с инструменталом</li>
+        <li>Саунд-дизайн, создание различных эффектов</li>
+        <li>Лимитирование и компрессия материала</li>
+      </ul>
+    </section>
+  </div>
+
+  <div tuiCardLarge tuiSurface="floating" class="card tui-space_top-4">
+    <header tuiHeader>
+      <h2 tuiTitle>
+        Пакет MIX<br />
+        & MASTER
+        <span tuiTitle>299$</span>
+      </h2>
+    </header>
+
+    <section>
+      <ul tuiList>
+        <li>Full Track Mixing</li>
+        <li>Стерео-мастеринг</li>
+        <li>Соблюдение сроков</li>
+      </ul>
+    </section>
+    <button class="btn" size="m" tuiButton type="button" appearance="outline">Заказать</button>
+  </div>
+</div>
+
+<section class="beats">
+  @for (beat of beats(); track beat) {
+    <div class="preview card" tuiSurface="floating" tuiCardMedium>
+      <div class="img img-{{ $index }}">
+        <div class="text">{{ beat }} VIBE</div>
+        <div class="price">29$</div>
+      </div>
+
+      <section>
+        <div class="actions">
+          <button class="btn" size="s" tuiButton type="button" appearance="outline">Превью</button>
+          <button class="btn" size="s" tuiButton type="button">Перейти</button>
+        </div>
+      </section>
+    </div>
+  }
+</section>
+
+<footer class="footer">
+  <img class="footer-logo" src="img/logo1.webp" alt="Лого" width="100" height="80" />
+  <div class="footer-content">
+    <nav>
+      <a href="#" class="icon">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+      <a href="#" class="icon">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+      <a href="#" class="icon">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+    </nav>
+    <span>© 2026 Herr Kotov Production | Все права защищены</span>
+  </div>
+</footer>
