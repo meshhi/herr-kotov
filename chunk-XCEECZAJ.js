@@ -1,0 +1,1 @@
+import{Mb as m,ab as a,tb as n,ub as p}from"./chunk-VSPOWCJE.js";var t=class o{static \u0275fac=function(e){return new(e||o)};static \u0275cmp=a({type:o,selectors:[["app-about-page"]],decls:2,vars:0,template:function(e,u){e&1&&(n(0,"p"),m(1,"about-page works!"),p())},encapsulation:2})};var b=[{path:"",component:t}];export{b as aboutRoutes};
