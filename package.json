@@ -9,7 +9,9 @@
     "test": "ng test",
     "format": "prettier --write \"src/**/*.{ts,html,less,css,json}\"",
     "format:check": "prettier --check \"src/**/*.{ts,html,less,css,json}\"",
-    "lint": "eslint . --ext .ts,.html"
+    "lint": "eslint . --ext .ts,.html",
+    "github-build": "ng build --configuration production --base-href herr-kotov",
+    "github-deploy": "npx angular-cli-ghpages --dir=dist/herr-kotov/browser --no-silent"
   },
   "prettier": {
     "printWidth": 100,
@@ -53,6 +55,7 @@
     "@angular/compiler-cli": "^21.0.0",
     "@typescript-eslint/eslint-plugin": "7.11.0",
     "@typescript-eslint/parser": "7.11.0",
+    "angular-cli-ghpages": "^3.0.2",
     "eslint": "8.57.1",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.5",

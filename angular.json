@@ -38,7 +38,8 @@
               "node_modules/@taiga-ui/core/styles/taiga-ui-theme.less",
               "node_modules/@taiga-ui/core/styles/taiga-ui-fonts.less",
               "src/styles.less"
-            ]
+            ],
+            "baseHref": "/herr-kotov/"
           },
           "configurations": {
             "production": {
